@@ -1,4 +1,30 @@
+# 🛒 React E-Commerce Project
+
+## Description
 Developed a responsive E-Commerce web application using React.js that allows users to browse products, search products by name, add and remove items from the shopping cart, and view the total cart value. Product information is fetched from a local JSON file, and the application provides a clean, user-friendly interface with reusable React components.
+
+## Technologies Used
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Bootstrap 5
+- Vite
+- JSON (Local Data)
+- Git & GitHub
+
+## Key Features
+- Product listing with images and specifications
+- Search products by name
+- Add To Cart functionality
+- Remove items from Cart
+- Cart item count in the Navbar
+- Total price calculation
+- Responsive design
+- Component-based architecture using React Hooks (useState, useEffect)
+
+## Project Preview
+React + Vite E-Commerce ApplicationDeveloped a responsive E-Commerce web application using React.js that allows users to browse products, search products by name, add and remove items from the shopping cart, and view the total cart value. Product information is fetched from a local JSON file, and the application provides a clean, user-friendly interface with reusable React components.
 
 Technologies Used
 React.js
