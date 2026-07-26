@@ -1,4 +1,4 @@
-# 🛒 React E-Commerce Project
+# React E-Commerce Project
 
 ## Description
 Developed a responsive E-Commerce web application using React.js that allows users to browse products, search products by name, add and remove items from the shopping cart, and view the total cart value. Product information is fetched from a local JSON file, and the application provides a clean, user-friendly interface with reusable React components.
